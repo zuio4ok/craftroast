@@ -1,0 +1,154 @@
+<!-- Зуй Єгор, 09.12.2026 -->
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraftRoast — Магазин свіжообсмаженої крафтової кави</title>
+    <meta name="description" content="Свіжообсмажена крафтова кава з Ефіопії, Колумбії та Бразилії. Щотижневе обсмаження, умови доставки та швидке оформлення замовлення онлайн.">
+    <link rel="icon" href="favicon.ico">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CraftRoast — Магазин свіжообсмаженої крафтової кави">
+    <meta property="og:description" content="Добірні зерна з Ефіопії, Колумбії та Бразилії. Обсмажуємо щотижня та доставляємо по всій країні.">
+    <meta property="og:image" content="https://<користувач>.github.io/craftroast/images/ethiopia.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">CraftRoast</a>
+
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#delivery">Доставка</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#order">Замовлення</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero" id="hero">
+            <div class="container">
+                <p class="hero-eyebrow">Магазин крафтової кави</p>
+                <h1 class="hero-title">Свіжообсмажена кава для вашого ранку</h1>
+                <p class="hero-text">Добірні зерна з Ефіопії, Колумбії та Бразилії. Обсмажуємо щотижня та доставляємо по всій країні.</p>
+                <a class="button" href="#catalog">Обрати каву</a>
+            </div>
+        </section>
+
+        <section class="catalog" id="catalog">
+            <div class="container">
+                <h2 class="section-title">Наш каталог</h2>
+
+                <div class="catalog-grid">
+                    <article class="product-card">
+                        <img class="product-image" src="images/ethiopia.jpg" alt="Пачка свіжообсмаженої кави Ефіопія Іргачеф у зернах" width="400" height="300">
+                        <h3 class="product-title">Ефіопія Іргачеф</h3>
+                        <p class="product-desc">Світле обсмаження під фільтр. Яскравий смак із нотами жасмину, бергамоту та стиглого персика.</p>
+                        <p class="product-price"><strong>340 грн</strong></p>
+                        <button type="button" class="card-button">Додати в кошик</button>
+                    </article>
+
+                    <article class="product-card">
+                        <img class="product-image" src="images/colombia.jpg" alt="Пачка кави Колумбія Супремо середнього обсмаження" width="400" height="300">
+                        <h3 class="product-title">Колумбія Супремо</h3>
+                        <p class="product-desc">Збалансований сорт середнього обсмаження з виразними нотами карамелі, червоного яблука та какао.</p>
+                        <p class="product-price"><strong>320 грн</strong></p>
+                        <button type="button" class="card-button">Додати в кошик</button>
+                    </article>
+
+                    <article class="product-card">
+                        <img class="product-image" src="images/brazil.jpg" alt="Пачка кави Бразилія Сантос для еспресо" width="400" height="300">
+                        <h3 class="product-title">Бразилія Сантос</h3>
+                        <p class="product-desc">Класичний бразильський сорт під еспресо. Щільне тіло, низька кислотність та відтінки смаженого фундука і шоколаду.</p>
+                        <p class="product-price"><strong>290 грн</strong></p>
+                        <button type="button" class="card-button">Додати в кошик</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="delivery" id="delivery">
+            <div class="container">
+                <h2 class="section-title">Умови доставки</h2>
+                <table class="delivery-table">
+                    <caption class="delivery-caption">Тарифи та терміни доставки по місту</caption>
+                    <thead>
+                        <tr>
+                            <th>Район / Спосіб</th>
+                            <th>Термін доставки</th>
+                            <th>Вартість</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Центральний район</td>
+                            <td>до 2 годин</td>
+                            <td>безкоштовно</td>
+                        </tr>
+                        <tr>
+                            <td>Інші райони міста</td>
+                            <td>до 4 годин</td>
+                            <td>70 грн</td>
+                        </tr>
+                        <tr>
+                            <td>Самовивіз із ростерії</td>
+                            <td>через 30 хвилин</td>
+                            <td>безкоштовно</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="order" id="order">
+            <div class="container">
+                <h2 class="section-title">Замовлення</h2>
+                <form class="order-form" action="#" method="post">
+                    <p class="form-group">
+                        <label class="form-label" for="customer-name">Ваше ім’я</label><br>
+                        <input class="form-control" type="text" id="customer-name" name="customer-name" placeholder="Олександр" required>
+                    </p>
+
+                    <p class="form-group">
+                        <label class="form-label" for="customer-phone">Телефон</label><br>
+                        <input class="form-control" type="tel" id="customer-phone" name="customer-phone" placeholder="+380 (99) 123-45-67" required>
+                    </p>
+
+                    <p class="form-group">
+                        <label class="form-label" for="delivery-method">Спосіб отримання</label><br>
+                        <select class="form-control" id="delivery-method" name="delivery-method">
+                            <option value="courier">Кур’єрська доставка</option>
+                            <option value="pickup">Самовивіз із ростерії</option>
+                            <option value="post">Доставка поштою</option>
+                        </select>
+                    </p>
+
+                    <p class="form-group">
+                        <label class="form-label" for="order-comment">Коментар до замовлення</label><br>
+                        <textarea class="form-control form-textarea" id="order-comment" name="order-comment" rows="4" cols="35" placeholder="Вкажіть потрібний помел (у зернах, під турку, під фільтр)..."></textarea>
+                    </p>
+
+                    <button class="button form-submit" type="submit">Оформити замовлення</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+        <div class="container footer-grid">
+            <p class="footer-text">CraftRoast, 2026</p>
+            <p class="footer-text">м. Київ, вул. Кавова, 12</p>
+            <p class="footer-text">+380 (44) 123-45-67 • hello@craftroast.ua</p>
+        </div>
+    </footer>
+</body>
+</html>
