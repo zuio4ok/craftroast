@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zuio4ok.github.io/craftroast/sitemap.xml
